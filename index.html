@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raalaa Jewellery — Timeless Luxury for UAE &amp; India | رالا للمجوهرات</title>
+  <meta name="description" content="Raalaa Jewellery — premium handcrafted jewellery for the UAE and India. Designed with heritage, elegance, and modern artistry. رالا للمجوهرات" />
+  <meta property="og:title" content="Raalaa Jewellery — Timeless Luxury | رالا للمجوهرات" />
+  <meta property="og:description" content="Premium handcrafted jewellery for UAE and India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,300;0,6..96,400;1,6..96,300&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&family=Noto+Naskh+Arabic:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor" class="cursor"></div>
+  <div id="cursor-follower" class="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-logo"><span class="nav-logo-en">Raalaa</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#products">Shop</a></li>
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" id="nav-cta-btn">Book Appointment</button>
+    <button class="nav-burger" id="nav-burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#hero" class="mobile-link">Home</a></li>
+      <li><a href="#collections" class="mobile-link">Collections</a></li>
+      <li><a href="#products" class="mobile-link">Shop</a></li>
+      <li><a href="#about" class="mobile-link">Our Story</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section id="hero" class="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-particles" id="particles-container"></div>
+
+    <!-- Gold radial beams -->
+    <div class="hero-rays" aria-hidden="true">
+      <div class="ray"></div><div class="ray"></div><div class="ray"></div>
+      <div class="ray"></div><div class="ray"></div><div class="ray"></div>
+    </div>
+
+    <!-- Two-column layout: text left, jewel right -->
+    <div class="hero-grid">
+
+      <!-- LEFT: Content -->
+      <div class="hero-content">
+
+        <!-- Monogram Logo -->
+        <div class="hero-monogram" id="hero-monogram">
+          <svg class="monogram-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Outer ring -->
+            <circle cx="60" cy="60" r="56" stroke="url(#goldRing)" stroke-width="0.8" stroke-dasharray="4 3"/>
+            <!-- Inner ring -->
+            <circle cx="60" cy="60" r="48" stroke="url(#goldRing)" stroke-width="0.4" opacity="0.5"/>
+            <!-- Diamond gem above R -->
+            <polygon points="60,10 67,20 60,30 53,20" fill="url(#diamondGrad)" opacity="0.95"/>
+            <polygon points="60,10 67,20 60,18" fill="rgba(255,255,255,0.6)"/>
+            <!-- Letter R -->
+            <text x="60" y="78" text-anchor="middle" font-family="Bodoni Moda, serif"
+              font-size="44" font-weight="300" fill="url(#goldText)" letter-spacing="2">R</text>
+            <defs>
+              <linearGradient id="goldRing" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#e2c97e"/>
+                <stop offset="50%" stop-color="#D4AF37"/>
+                <stop offset="100%" stop-color="#c9a84c"/>
+              </linearGradient>
+              <linearGradient id="diamondGrad" x1="53" y1="10" x2="67" y2="30" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ffffff"/>
+                <stop offset="40%" stop-color="#f5e9c8"/>
+                <stop offset="100%" stop-color="#D4AF37"/>
+              </linearGradient>
+              <linearGradient id="goldText" x1="40" y1="40" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#f5e9c8"/>
+                <stop offset="50%" stop-color="#D4AF37"/>
+                <stop offset="100%" stop-color="#c9a84c"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+
+        <!-- Brand name -->
+        <div class="hero-brand-wrap">
+          <h1 class="hero-brand-en" id="hero-brand-en">RAALAA</h1>
+          <p class="hero-brand-sub">JEWELLERY</p>
+        </div>
+
+        <!-- Gold divider -->
+        <div class="hero-ornament">
+          <span class="orn-line"></span>
+          <span class="orn-diamond">◆</span>
+          <span class="orn-line"></span>
+        </div>
+
+        <!-- Tagline -->
+        <div class="hero-tagline-wrap">
+          <p class="hero-tagline-en">Timeless Luxury Crafted for You</p>
+        </div>
+
+        <!-- Subheading -->
+        <div class="hero-sub-wrap">
+          <p class="hero-sub-en">Premium handcrafted jewellery for the UAE and India.<br>Designed with heritage, elegance, and modern artistry.</p>
+        </div>
+
+        <!-- CTA Buttons -->
+        <div class="hero-actions">
+          <a href="#collections" class="btn-hero-primary" id="explore-btn">
+            <span>Explore Collection</span>
+          </a>
+          <a href="#products" class="btn-hero-region" id="btn-uae">
+            <span class="region-flag">🇦🇪</span>
+            <span>Shop UAE</span>
+          </a>
+          <a href="#products" class="btn-hero-region" id="btn-india">
+            <span class="region-flag">🇮🇳</span>
+            <span>Shop India</span>
+          </a>
+        </div>
+
+        <!-- Trust line -->
+        <div class="hero-trust">
+          <span class="trust-icon">✦</span>
+          <span class="trust-en">Proudly serving customers across UAE &amp; India</span>
+          <span class="trust-icon">✦</span>
+        </div>
+
+        <!-- Location highlights -->
+        <div class="hero-locations">
+          <span>Dubai</span><span class="loc-dot">·</span>
+          <span>Abu Dhabi</span><span class="loc-dot">·</span>
+          <span>Sharjah</span>
+          <span class="loc-divider">|</span>
+          <span>Mumbai</span><span class="loc-dot">·</span>
+          <span>Delhi</span><span class="loc-dot">·</span>
+          <span>Hyderabad</span><span class="loc-dot">·</span>
+          <span>Chennai</span>
+        </div>
+
+      </div><!-- /hero-content -->
+
+      <!-- RIGHT: 3D Jewel -->
+      <div class="jewel-wrapper" id="jewel-wrapper">
+        <div class="jewel-ring-outer"></div>
+        <div class="jewel-ring-inner"></div>
+        <canvas id="jewel-canvas" width="480" height="480"></canvas>
+        <div class="jewel-glow"></div>
+        <div class="jewel-sparkle" id="jewel-sparkle"></div>
+      </div>
+
+    </div><!-- /hero-grid -->
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ MARQUEE ═══════════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Handcrafted</span><span class="dot">✦</span>
+      <span>Ethically Sourced</span><span class="dot">✦</span>
+      <span>Certified Diamonds</span><span class="dot">✦</span>
+      <span>Bespoke Designs</span><span class="dot">✦</span>
+      <span>Timeless Luxury</span><span class="dot">✦</span>
+      <span>Handcrafted</span><span class="dot">✦</span>
+      <span>Ethically Sourced</span><span class="dot">✦</span>
+      <span>Certified Diamonds</span><span class="dot">✦</span>
+      <span>Bespoke Designs</span><span class="dot">✦</span>
+      <span>Timeless Luxury</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════ COLLECTIONS ═══════════════ -->
+  <section id="collections" class="collections">
+    <div class="section-header" data-reveal>
+      <p class="section-label">What We Offer</p>
+      <h2 class="section-title">Our Collections</h2>
+      <p class="section-sub">Each piece is a love letter to craftsmanship, designed to transcend time.</p>
+    </div>
+    <div class="collections-grid">
+      <div class="collection-card" data-reveal data-delay="0">
+        <div class="collection-icon">
+          <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="18" stroke="currentColor" stroke-width="1.5"/><path d="M40 22v-8M40 58v8M22 40h-8M58 40h8M27.5 27.5l-5.6-5.6M52.5 52.5l5.6 5.6M52.5 27.5l5.6-5.6M27.5 52.5l-5.6 5.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Rings</h3>
+        <p>Solitaires, bands & statement rings forged in 18k gold and platinum.</p>
+        <a href="#products" class="collection-link">View Rings <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="collection-card" data-reveal data-delay="100">
+        <div class="collection-icon">
+          <svg viewBox="0 0 80 80" fill="none"><path d="M40 15c0 0-20 15-20 30a20 20 0 0040 0C60 30 40 15 40 15z" stroke="currentColor" stroke-width="1.5"/><circle cx="40" cy="45" r="6" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <h3>Necklaces</h3>
+        <p>Delicate chains and bold pendants that frame elegance around the neck.</p>
+        <a href="#products" class="collection-link">View Necklaces <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="collection-card" data-reveal data-delay="200">
+        <div class="collection-icon">
+          <svg viewBox="0 0 80 80" fill="none"><ellipse cx="30" cy="32" rx="8" ry="8" stroke="currentColor" stroke-width="1.5"/><ellipse cx="50" cy="32" rx="8" ry="8" stroke="currentColor" stroke-width="1.5"/><path d="M30 40v16M50 40v16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="30" cy="56" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="50" cy="56" r="4" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <h3>Earrings</h3>
+        <p>From subtle studs to cascading drops — grace for every occasion.</p>
+        <a href="#products" class="collection-link">View Earrings <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="collection-card" data-reveal data-delay="300">
+        <div class="collection-icon">
+          <svg viewBox="0 0 80 80" fill="none"><path d="M15 40a25 25 0 0050 0" stroke="currentColor" stroke-width="1.5"/><circle cx="28" cy="36" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="40" cy="32" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="52" cy="36" r="4" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <h3>Bracelets</h3>
+        <p>Tennis bracelets, bangles, and charms that speak without words.</p>
+        <a href="#products" class="collection-link">View Bracelets <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PRODUCTS ═══════════════ -->
+  <section id="products" class="products">
+    <div class="section-header" data-reveal>
+      <p class="section-label">Featured Pieces</p>
+      <h2 class="section-title">Signature Jewellery</h2>
+      <p class="section-sub">Masterpieces that define your story.</p>
+    </div>
+
+    <div class="filter-tabs" data-reveal>
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="rings">Rings</button>
+      <button class="filter-btn" data-filter="necklaces">Necklaces</button>
+      <button class="filter-btn" data-filter="earrings">Earrings</button>
+      <button class="filter-btn" data-filter="bracelets">Bracelets</button>
+    </div>
+
+    <div class="products-grid" id="products-grid">
+      <!-- Populated by JS -->
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT ═══════════════ -->
+  <section id="about" class="about">
+    <div class="about-image-wrap" data-reveal>
+      <img src="about.png" alt="Raala artisan crafting jewellery" class="about-img" loading="lazy" />
+      <div class="about-badge">
+        <span class="badge-num">5+</span>
+        <span class="badge-text">Years of<br>Mastery</span>
+      </div>
+    </div>
+    <div class="about-content">
+      <p class="section-label" data-reveal>Our Story</p>
+      <h2 class="about-title" data-reveal>Born from a Passion<br><em>for the Eternal</em></h2>
+      <p class="about-text" data-reveal>
+        Raala was founded on a singular belief — that true luxury is not measured in carats, but in the feeling a piece evokes when it rests upon the skin. Each jewel in our collection is hand-selected, ethically sourced, and brought to life by master artisans who have dedicated their lives to the craft.
+      </p>
+      <p class="about-text" data-reveal>
+        From the bustling souks of the Middle East to Antwerp's renowned diamond district, we trace the journey of every stone. What arrives in your hands is not merely jewellery — it is a story, a promise, a timeless heirloom.
+      </p>
+      <div class="about-stats" data-reveal>
+        <div class="stat"><span class="stat-num">2,400+</span><span class="stat-label">Pieces Crafted</span></div>
+        <div class="stat"><span class="stat-num">18k</span><span class="stat-label">Gold Standard</span></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Ethically Sourced</span></div>
+      </div>
+      <a href="#contact" class="btn-primary" data-reveal>Book a Private Viewing</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+  <section class="testimonials">
+    <div class="section-header" data-reveal>
+      <p class="section-label">Kind Words</p>
+      <h2 class="section-title">From Our Clients</h2>
+    </div>
+    <div class="testimonials-track" id="testimonials-track">
+      <div class="testimonial-card">
+        <div class="stars">✦ ✦ ✦ ✦ ✦</div>
+        <p>"My Raala engagement ring is everything I dreamed of. The craftsmanship is beyond exquisite — every glance at it takes my breath away."</p>
+        <div class="client-info"><span class="client-name">Layla Al-Mansouri</span><span class="client-role">Dubai, UAE</span></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">✦ ✦ ✦ ✦ ✦</div>
+        <p>"The bespoke necklace I commissioned for my mother was received with tears of joy. Raala truly understands the language of love through jewellery."</p>
+        <div class="client-info"><span class="client-name">Sara Khalil</span><span class="client-role">Riyadh, KSA</span></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">✦ ✦ ✦ ✦ ✦</div>
+        <p>"An unparalleled experience from consultation to delivery. Each piece tells a story, and mine is one I will cherish forever."</p>
+        <div class="client-info"><span class="client-name">Nour Haddad</span><span class="client-role">Beirut, Lebanon</span></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">✦ ✦ ✦ ✦ ✦</div>
+        <p>"I gifted my wife a Raala tennis bracelet on our anniversary — she hasn't taken it off since. The quality is simply spectacular."</p>
+        <div class="client-info"><span class="client-name">Omar Al-Rashid</span><span class="client-role">Abu Dhabi, UAE</span></div>
+      </div>
+    </div>
+    <div class="testimonial-dots" id="testimonial-dots"></div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section id="contact" class="contact">
+    <div class="section-header" data-reveal>
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title">Begin Your Journey</h2>
+      <p class="section-sub">Schedule a private consultation or enquire about a bespoke commission.</p>
+    </div>
+    <form class="contact-form" id="contact-form" data-reveal>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="c-name">Full Name</label>
+          <input type="text" id="c-name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="c-email">Email Address</label>
+          <input type="email" id="c-email" placeholder="your@email.com" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="c-interest">I'm interested in</label>
+        <select id="c-interest">
+          <option value="">Select a category</option>
+          <option>Engagement Rings</option>
+          <option>Wedding Bands</option>
+          <option>Necklaces</option>
+          <option>Earrings</option>
+          <option>Bracelets</option>
+          <option>Bespoke Commission</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="c-message">Message</label>
+        <textarea id="c-message" rows="4" placeholder="Tell us about your dream piece…"></textarea>
+      </div>
+      <button type="submit" class="btn-primary btn-full" id="contact-submit">Send Enquiry</button>
+      <p class="form-success" id="form-success">✦ Thank you — we'll be in touch within 24 hours.</p>
+    </form>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">Raala</div>
+        <p class="footer-tagline">Timeless Elegance in Every Sparkle</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="Pinterest" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.236 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.598-.299-1.482c0-1.388.806-2.428 1.808-2.428.853 0 1.267.641 1.267 1.408 0 .858-.546 2.14-.828 3.33-.236.995.499 1.806 1.476 1.806 1.772 0 3.135-1.867 3.135-4.56 0-2.385-1.715-4.052-4.163-4.052-2.836 0-4.5 2.126-4.5 4.326 0 .856.33 1.775.742 2.277a.3.3 0 01.069.286c-.076.315-.245 1 -.278 1.139-.045.184-.15.223-.346.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.967-.527-2.292-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.522 0 10-4.477 10-10S17.522 2 12 2z"/></svg>
+          </a>
+          <a href="#" aria-label="WhatsApp" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#products">Rings</a></li>
+          <li><a href="#products">Necklaces</a></li>
+          <li><a href="#products">Earrings</a></li>
+          <li><a href="#products">Bracelets</a></li>
+          <li><a href="#products">Bespoke</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#contact">Consultations</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>The Inner Circle</h4>
+        <p>Receive invitations to private previews and first access to new collections.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" id="nl-email" placeholder="Your email address" required />
+          <button type="submit" id="nl-submit">✦</button>
+        </form>
+        <p class="nl-success" id="nl-success">Welcome to the circle.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Raala. All rights reserved. Crafted with love.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="product-modal">
+      <button class="modal-close" id="modal-close">✕</button>
+      <div class="modal-inner">
+        <div class="modal-img-wrap">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="modal-details">
+          <p class="modal-category" id="modal-category"></p>
+          <h3 class="modal-name" id="modal-name"></h3>
+          <p class="modal-desc" id="modal-desc"></p>
+          <div class="modal-price-row">
+            <span class="modal-price" id="modal-price"></span>
+            <span class="modal-badge">In Stock</span>
+          </div>
+          <button class="btn-primary btn-full modal-enquire" id="modal-enquire">Enquire Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
